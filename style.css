@@ -1,1 +1,111 @@
- , script.js, README.md
+
+body{
+    font-family: poppins;
+    display: flex;
+
+    justify-content: center;
+    
+}
+
+.todo{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 600px;
+}
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 60%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 4px 15px rgba(95, 94, 94, 0.3);
+    padding: 20px 10px 20px 10px;
+    border-radius: 20px;
+}
+
+form{
+    width: 90%;
+}
+.task-input{
+    padding-left: 10px;
+    height: 30px;
+    border: solid 1px #307fed;
+    border-radius: 30px;
+    width: 80%;
+
+}
+
+.button{
+    border: solid 1px;
+    border-radius: 30px;
+    font-family: poppins;
+    height: 30px ;
+    width: 30px;
+    font-size: 1rem;
+    font-weight: 700;
+
+    background-color: #307fed;
+    color : #fdfdfd;
+
+    transition: 0.3s ease;
+
+}
+
+.button:hover{
+    background-color: #ffffff;
+    color : #297fd5;
+
+}
+
+ul{
+  
+    padding: 10px 30px 10px 30px;
+    width: 90%;
+}
+
+
+.contenu {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 0.5fr 3.5fr 0.5fr;
+  padding: 10px;
+
+    color: #444444;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.trash{
+opacity: 0;
+font-size: 0.8rem;
+color: #616161;
+transition: 0.2s ease-in-out;
+
+}
+li:hover{
+    background-color: #307fed11;;
+    border-radius: 30px;
+    padding-left: 20px;
+}
+li:hover .trash{
+    opacity: 1;
+
+}
+
+.trash:hover, .uncheck:hover{
+    font-size: 1rem;
+    color: #0978d9;
+}
+
+.checked-task{
+    text-decoration: line-through;
+}
+
+
+
